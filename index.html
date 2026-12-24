@@ -1,0 +1,2104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>The Green Thali | An Elevated Indian Dining Experience</title>
+  <meta name="description" content="Discover The Green Thali, an elegant Indian dining experience in Delhi. Explore our signature dishes and reserve your table or order through WhatsApp.">
+  <meta name="theme-color" content="#173D2D">
+
+  <meta property="og:title" content="The Green Thali | Modern Indian Dining">
+  <meta property="og:description" content="A refined Indian dining experience. Discover The Green Thali.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1546833999-b9f581a1996d">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "The Green Thali",
+    "servesCuisine": "[Cuisine Type]",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Delhi",
+      "addressCountry": "IN"
+    },
+    "telephone": "+919999999999",
+    "url": "https://example.com"
+  }
+  </script>
+
+  <style>
+    :root {
+      --green: #173D2D;
+      --green-dark: #102C20;
+      --green-light: #254B39;
+      --ivory: #F7F4EC;
+      --cream: #EEE9DD;
+      --brass: #B59A63;
+      --text: #26352B;
+      --muted: #777B70;
+      --white: #FFFFFF;
+      --serif: 'Cormorant Garamond', serif;
+      --sans: 'Jost', sans-serif;
+      --container: 1240px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      background: var(--ivory);
+      color: var(--text);
+      font-family: var(--sans);
+      overflow-x: hidden;
+    }
+
+    body.menu-open {
+      overflow: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .container {
+      width: min(90%, var(--container));
+      margin-inline: auto;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--brass);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 30px;
+      height: 1px;
+      background: var(--brass);
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(42px, 5.5vw, 72px);
+      font-weight: 500;
+      line-height: 0.98;
+      color: var(--green);
+    }
+
+    .section-title em {
+      color: var(--brass);
+      font-weight: 400;
+    }
+
+    .section-description {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.9;
+      font-weight: 300;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 16px 27px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      transition: all .35s ease;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      color: var(--ivory);
+      background: var(--green);
+      border-color: var(--green);
+    }
+
+    .btn-primary:hover {
+      background: var(--brass);
+      border-color: var(--brass);
+      color: var(--green-dark);
+    }
+
+    .btn-outline {
+      color: var(--ivory);
+      border-color: rgba(255,255,255,.65);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: var(--ivory);
+      color: var(--green);
+    }
+
+    .btn-light {
+      color: var(--green);
+      border-color: var(--green);
+      background: transparent;
+    }
+
+    .btn-light:hover {
+      background: var(--green);
+      color: var(--ivory);
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 1000;
+      padding: 25px 0;
+      transition: all .35s ease;
+      color: var(--white);
+    }
+
+    .navbar.scrolled {
+      padding: 14px 0;
+      background: rgba(247,244,236,.97);
+      backdrop-filter: blur(15px);
+      color: var(--green);
+      box-shadow: 0 3px 20px rgba(0,0,0,.06);
+    }
+
+    .nav-inner {
+      width: min(92%, 1380px);
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .logo-icon {
+      width: 39px;
+      height: 39px;
+      border: 1px solid var(--brass);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--brass);
+      font-family: var(--serif);
+      font-size: 23px;
+    }
+
+    .logo-text {
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 600;
+      line-height: 1;
+    }
+
+    .logo-text small {
+      display: block;
+      font-family: var(--sans);
+      font-size: 8px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-top: 5px;
+      font-weight: 400;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 11px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      font-weight: 500;
+      position: relative;
+    }
+
+    .nav-links a:not(.nav-cta)::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -7px;
+      width: 0;
+      height: 1px;
+      background: var(--brass);
+      transition: width .3s;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      padding: 13px 20px;
+      border: 1px solid var(--brass);
+      color: inherit;
+      transition: .3s;
+    }
+
+    .nav-cta:hover {
+      background: var(--brass);
+      color: var(--green-dark);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: inherit;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      position: relative;
+      height: 100svh;
+      min-height: 680px;
+      display: flex;
+      align-items: center;
+      color: var(--white);
+      overflow: hidden;
+      background: var(--green-dark);
+    }
+
+    .hero-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 115%;
+      object-fit: cover;
+      object-position: center;
+      animation: heroZoom 12s ease-out forwards;
+      will-change: transform;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(10,29,19,.88) 0%, rgba(10,29,19,.62) 48%, rgba(10,29,19,.1) 100%),
+        linear-gradient(0deg, rgba(10,29,19,.4), transparent 45%);
+      z-index: 1;
+    }
+
+    @keyframes heroZoom {
+      from { transform: scale(1.12); }
+      to { transform: scale(1); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: min(90%, 1240px);
+      margin: auto;
+      padding-top: 80px;
+    }
+
+    .hero-label {
+      color: var(--brass);
+      font-size: 11px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 26px;
+      opacity: 0;
+      animation: reveal .8s .2s forwards;
+    }
+
+    .hero h1 {
+      max-width: 800px;
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(65px, 9.5vw, 120px);
+      line-height: .88;
+      letter-spacing: -2px;
+      opacity: 0;
+      animation: reveal 1s .4s forwards;
+    }
+
+    .hero h1 em {
+      color: var(--brass);
+      font-weight: 400;
+    }
+
+    .hero-description {
+      max-width: 450px;
+      font-size: 15px;
+      font-weight: 300;
+      line-height: 1.9;
+      color: rgba(255,255,255,.8);
+      margin: 30px 0 35px;
+      opacity: 0;
+      animation: reveal .8s .65s forwards;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      opacity: 0;
+      animation: reveal .8s .85s forwards;
+    }
+
+    @keyframes reveal {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-bottom {
+      position: absolute;
+      bottom: 35px;
+      left: 5%;
+      right: 5%;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+      color: rgba(255,255,255,.65);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .scroll-indicator {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .scroll-indicator span {
+      width: 42px;
+      height: 1px;
+      background: var(--brass);
+    }
+
+    /* ABOUT */
+
+    .about {
+      padding: 130px 0;
+      overflow: hidden;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 100px;
+      align-items: center;
+    }
+
+    .about-images {
+      position: relative;
+      padding: 0 40px 55px 0;
+    }
+
+    .about-main-image {
+      height: 580px;
+    }
+
+    .about-small-image {
+      position: absolute;
+      width: 47%;
+      height: 240px;
+      right: 0;
+      bottom: 0;
+      border: 10px solid var(--ivory);
+    }
+
+    .image-caption {
+      position: absolute;
+      left: -25px;
+      top: 55px;
+      writing-mode: vertical-rl;
+      font-size: 10px;
+      letter-spacing: 3px;
+      color: var(--brass);
+      text-transform: uppercase;
+    }
+
+    .about-content .eyebrow {
+      margin-bottom: 26px;
+    }
+
+    .about-content .section-title {
+      margin-bottom: 25px;
+    }
+
+    .about-content .section-description {
+      margin-bottom: 18px;
+    }
+
+    .about-signature {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-top: 35px;
+    }
+
+    .signature-mark {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 35px;
+      color: var(--brass);
+    }
+
+    .signature-text {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* PHILOSOPHY STRIP */
+
+    .philosophy {
+      padding: 85px 0;
+      background: var(--green);
+      color: var(--ivory);
+      text-align: center;
+    }
+
+    .philosophy .eyebrow {
+      justify-content: center;
+    }
+
+    .philosophy h2 {
+      max-width: 850px;
+      margin: 28px auto;
+      font-family: var(--serif);
+      font-size: clamp(38px, 5vw, 65px);
+      font-weight: 400;
+      line-height: 1.1;
+    }
+
+    .philosophy h2 em {
+      color: var(--brass);
+    }
+
+    .philosophy p {
+      max-width: 570px;
+      margin: auto;
+      color: rgba(255,255,255,.65);
+      font-size: 14px;
+      line-height: 1.9;
+      font-weight: 300;
+    }
+
+    /* MENU */
+
+    .menu-section {
+      padding: 125px 0;
+    }
+
+    .menu-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 30px;
+      margin-bottom: 65px;
+    }
+
+    .menu-heading .section-title {
+      margin-top: 20px;
+    }
+
+    .menu-heading .section-description {
+      max-width: 350px;
+    }
+
+    .dish-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr 1fr;
+      gap: 35px;
+      align-items: start;
+    }
+
+    .dish:nth-child(2) {
+      margin-top: 75px;
+    }
+
+    .dish:nth-child(3) {
+      margin-top: 25px;
+    }
+
+    .dish-image-wrap {
+      position: relative;
+      overflow: hidden;
+      background: var(--cream);
+    }
+
+    .dish img {
+      height: 390px;
+      transition: transform .8s cubic-bezier(.2,.7,.3,1);
+    }
+
+    .dish:nth-child(2) img {
+      height: 320px;
+    }
+
+    .dish:hover img {
+      transform: scale(1.06);
+    }
+
+    .dish-info {
+      padding: 22px 0;
+      border-bottom: 1px solid rgba(23,61,45,.2);
+    }
+
+    .dish-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .dish h3 {
+      font-family: var(--serif);
+      font-size: 29px;
+      font-weight: 500;
+      color: var(--green);
+    }
+
+    .dish-price {
+      color: var(--brass);
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    .dish p {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 300;
+      line-height: 1.7;
+      margin: 9px 0 16px;
+    }
+
+    .dish-link {
+      font-size: 10px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--green);
+      display: inline-flex;
+      gap: 10px;
+      transition: .3s;
+    }
+
+    .dish-link:hover {
+      color: var(--brass);
+      gap: 16px;
+    }
+
+    /* EXPERIENCE */
+
+    .experience {
+      background: var(--cream);
+      padding: 120px 0;
+    }
+
+    .experience-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 65px;
+    }
+
+    .experience-header .eyebrow {
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .experience-header .section-title {
+      margin-bottom: 20px;
+    }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid rgba(23,61,45,.2);
+      border-bottom: 1px solid rgba(23,61,45,.2);
+    }
+
+    .experience-item {
+      padding: 45px 35px;
+      border-right: 1px solid rgba(23,61,45,.2);
+      transition: background .3s;
+    }
+
+    .experience-item:last-child {
+      border-right: 0;
+    }
+
+    .experience-item:hover {
+      background: rgba(255,255,255,.35);
+    }
+
+    .experience-number {
+      color: var(--brass);
+      font-family: var(--serif);
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .experience-item h3 {
+      color: var(--green);
+      font-family: var(--serif);
+      font-size: 34px;
+      font-weight: 500;
+      margin-bottom: 15px;
+    }
+
+    .experience-item p {
+      font-size: 13px;
+      line-height: 1.9;
+      font-weight: 300;
+      color: var(--muted);
+    }
+
+    /* GALLERY */
+
+    .gallery-section {
+      padding: 125px 0;
+    }
+
+    .gallery-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      margin-bottom: 55px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .85fr 1.05fr;
+      grid-template-rows: 280px 230px;
+      gap: 16px;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      position: relative;
+      background: var(--cream);
+    }
+
+    .gallery-item img {
+      height: 100%;
+      transition: transform .7s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-item:nth-child(1) {
+      grid-row: span 2;
+    }
+
+    .gallery-item:nth-child(4) {
+      grid-column: span 2;
+    }
+
+    /* TESTIMONIALS */
+
+    .testimonials {
+      background: var(--green);
+      color: var(--ivory);
+      padding: 115px 0;
+      text-align: center;
+    }
+
+    .testimonials .eyebrow {
+      justify-content: center;
+    }
+
+    .testimonials h2 {
+      font-family: var(--serif);
+      font-size: clamp(42px, 5vw, 65px);
+      font-weight: 400;
+      margin: 20px 0;
+    }
+
+    .testimonial-content {
+      max-width: 620px;
+      margin: auto;
+    }
+
+    .testimonial-content p {
+      font-family: var(--serif);
+      font-size: 27px;
+      line-height: 1.5;
+      color: rgba(255,255,255,.8);
+    }
+
+    .testimonial-note {
+      color: var(--brass);
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 25px;
+    }
+
+    /* FAQ */
+
+    .faq-section {
+      padding: 120px 0;
+    }
+
+    .faq-layout {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 100px;
+    }
+
+    .faq-intro .section-title {
+      margin: 20px 0;
+    }
+
+    .faq-list {
+      border-top: 1px solid rgba(23,61,45,.2);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid rgba(23,61,45,.2);
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 24px 0;
+      border: 0;
+      background: transparent;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-align: left;
+      gap: 20px;
+      cursor: pointer;
+      color: var(--green);
+      font-family: var(--serif);
+      font-size: 25px;
+    }
+
+    .faq-icon {
+      color: var(--brass);
+      font-family: var(--sans);
+      font-size: 23px;
+      transition: transform .3s;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease;
+    }
+
+    .faq-answer p {
+      padding: 0 35px 23px 0;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.9;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    /* CONTACT */
+
+    .contact {
+      background: var(--green);
+      color: var(--ivory);
+      padding: 120px 0 100px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 100px;
+    }
+
+    .contact .eyebrow {
+      margin-bottom: 25px;
+    }
+
+    .contact h2 {
+      font-family: var(--serif);
+      font-size: clamp(50px, 6vw, 75px);
+      line-height: .95;
+      font-weight: 400;
+      margin-bottom: 25px;
+    }
+
+    .contact h2 em {
+      color: var(--brass);
+    }
+
+    .contact-description {
+      color: rgba(255,255,255,.65);
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.9;
+      max-width: 420px;
+      margin-bottom: 30px;
+    }
+
+    .contact-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px 25px;
+    }
+
+    .contact-detail h4 {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--brass);
+      margin-bottom: 12px;
+    }
+
+    .contact-detail p,
+    .contact-detail a {
+      color: rgba(255,255,255,.8);
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.8;
+    }
+
+    .contact-detail a:hover {
+      color: var(--brass);
+    }
+
+    .contact-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+
+    .contact-image {
+      height: 550px;
+      position: relative;
+    }
+
+    .contact-image img {
+      height: 100%;
+    }
+
+    .contact-image::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border: 1px solid rgba(181,154,99,.6);
+      margin: 15px;
+      pointer-events: none;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: var(--green-dark);
+      color: var(--ivory);
+      padding: 65px 0 25px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+      padding-bottom: 55px;
+      border-bottom: 1px solid rgba(255,255,255,.15);
+    }
+
+    .footer-brand p {
+      max-width: 280px;
+      color: rgba(255,255,255,.55);
+      font-size: 12px;
+      font-weight: 300;
+      line-height: 1.9;
+      margin-top: 20px;
+    }
+
+    .footer-links h4 {
+      color: var(--brass);
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      font-size: 12px;
+      color: rgba(255,255,255,.65);
+      transition: color .3s;
+    }
+
+    .footer-links a:hover {
+      color: var(--brass);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 25px;
+      gap: 20px;
+      color: rgba(255,255,255,.4);
+      font-size: 10px;
+      letter-spacing: .5px;
+    }
+
+    /* WHATSAPP FLOATING BUTTON */
+
+    .whatsapp-float {
+      position: fixed;
+      z-index: 999;
+      bottom: 25px;
+      right: 25px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #25D366;
+      display: grid;
+      place-items: center;
+      color: white;
+      box-shadow: 0 5px 25px rgba(0,0,0,.2);
+      transition: transform .3s;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-5px) scale(1.05);
+    }
+
+    .whatsapp-float svg {
+      width: 29px;
+      height: 29px;
+      fill: currentColor;
+    }
+
+    /* SCROLL ANIMATIONS */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(35px);
+      transition: opacity .8s ease, transform .8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width: 1000px) {
+      .nav-links {
+        gap: 18px;
+      }
+
+      .about-grid,
+      .faq-layout,
+      .contact-grid {
+        gap: 50px;
+      }
+
+      .dish img {
+        height: 320px;
+      }
+
+      .gallery-grid {
+        grid-template-rows: 230px 190px;
+      }
+    }
+
+    @media(max-width: 760px) {
+      .navbar {
+        padding: 17px 0;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: min(85%, 380px);
+        height: 100svh;
+        padding: 110px 35px 40px;
+        background: var(--green);
+        color: var(--ivory);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        transition: right .4s ease;
+      }
+
+      .nav-links.active {
+        right: 0;
+      }
+
+      .nav-links a {
+        font-size: 14px;
+      }
+
+      .nav-cta {
+        margin-top: 10px;
+      }
+
+      .hero {
+        min-height: 680px;
+        height: 95svh;
+      }
+
+      .hero::after {
+        background: linear-gradient(90deg, rgba(10,29,19,.8), rgba(10,29,19,.45)),
+                    linear-gradient(0deg, rgba(10,29,19,.35), transparent);
+      }
+
+      .hero h1 {
+        font-size: clamp(66px, 14vw, 95px);
+      }
+
+      .hero-description {
+        max-width: 380px;
+        font-size: 14px;
+      }
+
+      .hero-bottom {
+        bottom: 22px;
+        font-size: 8px;
+      }
+
+      .about,
+      .menu-section,
+      .gallery-section,
+      .faq-section {
+        padding: 85px 0;
+      }
+
+      .about-grid,
+      .faq-layout,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+      }
+
+      .about-images {
+        margin-left: 20px;
+      }
+
+      .about-main-image {
+        height: 430px;
+      }
+
+      .about-small-image {
+        height: 170px;
+      }
+
+      .menu-heading,
+      .gallery-heading {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .dish-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 18px;
+      }
+
+      .dish:nth-child(2),
+      .dish:nth-child(3) {
+        margin-top: 0;
+      }
+
+      .dish:nth-child(3) {
+        grid-column: span 2;
+        width: 70%;
+        margin-inline: auto;
+      }
+
+      .dish img,
+      .dish:nth-child(2) img {
+        height: 270px;
+      }
+
+      .experience {
+        padding: 85px 0;
+      }
+
+      .experience-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .experience-item {
+        border-right: 0;
+        border-bottom: 1px solid rgba(23,61,45,.2);
+        padding: 32px 15px;
+      }
+
+      .experience-item:last-child {
+        border-bottom: 0;
+      }
+
+      .experience-number {
+        margin-bottom: 15px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 260px 200px 200px;
+      }
+
+      .gallery-item:nth-child(1) {
+        grid-row: span 2;
+      }
+
+      .gallery-item:nth-child(4) {
+        grid-column: span 2;
+      }
+
+      .testimonials,
+      .contact {
+        padding: 85px 0;
+      }
+
+      .testimonial-content p {
+        font-size: 23px;
+      }
+
+      .contact-image {
+        height: 400px;
+      }
+
+      .footer-top {
+        flex-wrap: wrap;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 25px;
+      }
+
+      .footer-brand {
+        grid-column: span 2;
+      }
+    }
+
+    @media(max-width: 420px) {
+      .logo-text {
+        font-size: 22px;
+      }
+
+      .hero h1 {
+        font-size: 65px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .dish-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .dish:nth-child(3) {
+        grid-column: auto;
+        width: 100%;
+      }
+
+      .dish img,
+      .dish:nth-child(2) img {
+        height: 320px;
+      }
+
+      .gallery-grid {
+        grid-template-rows: 220px 170px 170px;
+        gap: 9px;
+      }
+
+      .contact-details {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        bottom: 18px;
+        right: 18px;
+      }
+    }
+
+    @media(prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner">
+      <a href="#home" class="logo" aria-label="The Green Thali home">
+        <div class="logo-icon">G</div>
+        <div class="logo-text">
+          The Green Thali
+          <small>Modern Indian Dining</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Our Menu</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#" class="nav-cta whatsapp-link" data-message="Hello The Green Thali! I would like to reserve a table.">Reserve a Table ↗</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+      <img
+        class="hero-image parallax-image"
+        src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=2000&q=85"
+        alt="Beautifully presented Indian thali"
+        fetchpriority="high"
+        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1600&q=80';"
+      >
+
+      <div class="hero-content">
+        <div class="hero-label">An Elevated Indian Dining Experience</div>
+
+        <h1>
+          A Taste of<br>
+          India, <em>Reimagined.</em>
+        </h1>
+
+        <p class="hero-description">
+          Discover a dining experience where the richness of Indian culinary traditions meets an atmosphere of understated elegance.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Explore Our Menu ↗</a>
+
+          <a href="#" class="btn btn-outline whatsapp-link"
+             data-message="Hello The Green Thali! I would like to reserve a table.">
+            Reserve Your Table ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>Delhi, India</span>
+        <div class="scroll-indicator">
+          Scroll to Discover <span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+
+        <div class="about-images reveal">
+          <div class="image-caption">The Art of Indian Hospitality</div>
+
+          <img
+            class="about-main-image"
+            src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1000&q=85"
+            alt="Indian culinary presentation"
+            loading="lazy"
+          >
+
+          <img
+            class="about-small-image"
+            src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80"
+            alt="Freshly prepared food"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="about-content reveal">
+          <div class="eyebrow">Our Story</div>
+
+          <h2 class="section-title">
+            More Than a Meal.<br>
+            A <em>Celebration</em><br>
+            of India.
+          </h2>
+
+          <p class="section-description">
+            At The Green Thali, we believe that great food brings people together. Our approach celebrates the richness of Indian food culture through thoughtful presentation and an inviting dining atmosphere.
+          </p>
+
+          <p class="section-description">
+            Whether it's an intimate dinner, a family gathering or a special celebration, every visit should feel memorable.
+          </p>
+
+          <div class="about-signature">
+            <div class="signature-mark">The Green Thali</div>
+            <div class="signature-text">An experience worth sharing</div>
+          </div>
+
+          <a href="#experience" class="btn btn-light" style="margin-top:35px;">
+            Discover Our Experience ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+
+    <section class="philosophy">
+      <div class="container reveal">
+        <div class="eyebrow">Our Philosophy</div>
+
+        <h2>
+          Good food. Great company.<br>
+          <em>Beautiful moments.</em>
+        </h2>
+
+        <p>
+          Every table has a story. Every meal creates a memory.
+          Come together and experience the joy of Indian dining.
+        </p>
+      </div>
+    </section>
+
+    <!-- SIGNATURE MENU -->
+
+    <section class="menu-section" id="menu">
+      <div class="container">
+
+        <div class="menu-heading reveal">
+          <div>
+            <div class="eyebrow">A Taste of Excellence</div>
+            <h2 class="section-title">Our Signature<br><em>Selections.</em></h2>
+          </div>
+
+          <p class="section-description">
+            Explore our signature creations. Add your actual dishes, descriptions and prices before publishing.
+          </p>
+        </div>
+
+        <div class="dish-grid">
+
+          <article class="dish reveal">
+            <div class="dish-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=850&q=85"
+                alt="Indian thali presentation"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="dish-info">
+              <div class="dish-top">
+                <h3>[Dish Name 01]</h3>
+                <span class="dish-price">₹ [Price]</span>
+              </div>
+
+              <p>[Add a short description of this signature dish and its ingredients.]</p>
+
+              <a href="#" class="dish-link whatsapp-link"
+                 data-message="Hello The Green Thali! I would like to enquire about [Dish Name 01].">
+                Enquire About Dish <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="dish reveal">
+            <div class="dish-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=850&q=85"
+                alt="Indian food served beautifully"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="dish-info">
+              <div class="dish-top">
+                <h3>[Dish Name 02]</h3>
+                <span class="dish-price">₹ [Price]</span>
+              </div>
+
+              <p>[Add a short description of this signature dish and its ingredients.]</p>
+
+              <a href="#" class="dish-link whatsapp-link"
+                 data-message="Hello The Green Thali! I would like to enquire about [Dish Name 02].">
+                Enquire About Dish <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="dish reveal">
+            <div class="dish-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=850&q=85"
+                alt="Indian cuisine and fresh ingredients"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="dish-info">
+              <div class="dish-top">
+                <h3>[Dish Name 03]</h3>
+                <span class="dish-price">₹ [Price]</span>
+              </div>
+
+              <p>[Add a short description of this signature dish and its ingredients.]</p>
+
+              <a href="#" class="dish-link whatsapp-link"
+                 data-message="Hello The Green Thali! I would like to enquire about [Dish Name 03].">
+                Enquire About Dish <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <div style="text-align:center;margin-top:55px;" class="reveal">
+          <a href="#" class="btn btn-primary whatsapp-link"
+             data-message="Hello The Green Thali! Please share your complete menu.">
+            Request Complete Menu ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DINING EXPERIENCE -->
+
+    <section class="experience" id="experience">
+      <div class="container">
+
+        <div class="experience-header reveal">
+          <div class="eyebrow">Designed Around You</div>
+          <h2 class="section-title">An Experience for <em>Every Occasion.</em></h2>
+          <p class="section-description">
+            From everyday dining to life's special celebrations, discover a welcoming space for every occasion.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+
+          <article class="experience-item reveal">
+            <div class="experience-number">01 / 03</div>
+            <h3>Family Dining</h3>
+            <p>
+              Bring everyone together around the table and enjoy meaningful moments over a delicious meal.
+            </p>
+          </article>
+
+          <article class="experience-item reveal">
+            <div class="experience-number">02 / 03</div>
+            <h3>Private Dining</h3>
+            <p>
+              Discover a more personal dining experience for intimate gatherings and special occasions.
+            </p>
+          </article>
+
+          <article class="experience-item reveal">
+            <div class="experience-number">03 / 03</div>
+            <h3>Group Celebrations</h3>
+            <p>
+              Make birthdays, celebrations and get-togethers memorable with food and great company.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+
+        <div class="gallery-heading reveal">
+          <div>
+            <div class="eyebrow">A Visual Experience</div>
+            <h2 class="section-title" style="margin-top:20px;">
+              Moments Worth<br><em>Savouring.</em>
+            </h2>
+          </div>
+
+          <p class="section-description" style="max-width:300px;">
+            A glimpse into the world of food, hospitality and beautiful dining moments.
+          </p>
+        </div>
+
+        <div class="gallery-grid reveal">
+
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85"
+              alt="Elegant restaurant dining experience"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80"
+              alt="Traditional Indian thali"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=85"
+              alt="Restaurant interior"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1100&q=85"
+              alt="Beautiful Indian food presentation"
+              loading="lazy"
+            >
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+
+    <section class="testimonials">
+      <div class="container reveal">
+        <div class="eyebrow">Guest Experiences</div>
+
+        <h2>Words From Our Guests.</h2>
+
+        <div class="testimonial-content">
+          <p>
+            "Your guests' genuine experiences deserve to be celebrated here."
+          </p>
+
+          <div class="testimonial-note">
+            Genuine customer review placeholder — Add verified reviews here
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+
+    <section class="faq-section" id="faq">
+      <div class="container faq-layout">
+
+        <div class="faq-intro reveal">
+          <div class="eyebrow">Good to Know</div>
+
+          <h2 class="section-title">
+            Frequently<br>
+            Asked <em>Questions.</em>
+          </h2>
+
+          <p class="section-description">
+            Everything you need to know before visiting The Green Thali.
+          </p>
+
+          <a href="#" class="btn btn-light whatsapp-link"
+             data-message="Hello The Green Thali! I have a question about your restaurant."
+             style="margin-top:30px;">
+            Ask Us Anything ↗
+          </a>
+        </div>
+
+        <div class="faq-list reveal">
+
+          <div class="faq-item active">
+            <button class="faq-question" aria-expanded="true">
+              How can I reserve a table?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" style="max-height:200px;">
+              <p>
+                Simply click on the Reserve a Table button and send us a WhatsApp message with your preferred date, time and number of guests.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Can I order food through WhatsApp?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes. Use our WhatsApp ordering option to enquire about available dishes and place your food order.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Do you accommodate group celebrations?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Contact our team through WhatsApp to discuss your group celebration and available arrangements.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Where are you located?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                The Green Thali is located in Delhi, India. Contact us for the complete restaurant address and directions.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              What are your opening hours?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Please contact us through WhatsApp to confirm our current opening hours.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+
+        <div class="contact-content reveal">
+          <div class="eyebrow">Come Find Us</div>
+
+          <h2>
+            Your Table<br>
+            <em>Awaits.</em>
+          </h2>
+
+          <p class="contact-description">
+            Whether you're planning a family dinner, a special celebration or simply craving something delicious, we'd love to hear from you.
+          </p>
+
+          <div class="contact-details">
+
+            <div class="contact-detail">
+              <h4>Our Location</h4>
+              <p>[Add Complete Restaurant Address], Delhi, India</p>
+            </div>
+
+            <div class="contact-detail">
+              <h4>Opening Hours</h4>
+              <p>[Add Opening Days]</p>
+              <p>[Add Opening and Closing Timings]</p>
+            </div>
+
+            <div class="contact-detail">
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">
+                +91 99999 99999
+              </a>
+            </div>
+
+            <div class="contact-detail">
+              <h4>Find Us</h4>
+              <a href="https://www.google.com/maps/search/?api=1&query=The+Green+Thali+Delhi"
+                 target="_blank" rel="noopener noreferrer">
+                View on Google Maps ↗
+              </a>
+            </div>
+
+          </div>
+
+          <div class="contact-actions">
+            <a href="#" class="btn btn-primary whatsapp-link"
+               data-message="Hello The Green Thali! I would like to reserve a table.">
+              Reserve a Table ↗
+            </a>
+
+            <a href="#" class="btn btn-outline whatsapp-link"
+               data-message="Hello The Green Thali! I would like to enquire about placing a food order.">
+              Order on WhatsApp
+            </a>
+          </div>
+
+        </div>
+
+        <div class="contact-image reveal">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85"
+            alt="Elegant restaurant interior"
+            loading="lazy"
+          >
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <div class="logo-icon">G</div>
+            <div class="logo-text">
+              The Green Thali
+              <small>Modern Indian Dining</small>
+            </div>
+          </a>
+
+          <p>
+            Celebrating Indian food, beautiful dining moments and the joy of coming together.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#" class="whatsapp-link" data-message="Hello The Green Thali! I would like to make an enquiry.">Make an Enquiry</a></li>
+            <li><a href="#" class="whatsapp-link" data-message="Hello The Green Thali! I would like to place an order.">Order Online</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><a href="[Instagram URL]" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="[Facebook URL]" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> The Green Thali. All Rights Reserved.</p>
+        <p>Crafted with care. Inspired by India.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+
+  <a
+    href="#"
+    class="whatsapp-float whatsapp-link"
+    data-message="Hello The Green Thali! I would like to make an enquiry."
+    aria-label="Contact The Green Thali on WhatsApp"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 .8A15.1 15.1 0 0 0 3.05 23.67L.9 31.2l7.7-2.02A15.2 15.2 0 1 0 16 .8zm0 27.65c-2.35 0-4.65-.63-6.65-1.83l-.48-.28-4.57 1.2 1.22-4.46-.31-.5A12.5 12.5 0 1 1 16 28.45zm6.87-9.38c-.38-.19-2.25-1.11-2.6-1.24-.35-.13-.6-.19-.85.19-.25.38-.98 1.24-1.2 1.49-.22.25-.44.28-.82.09-.38-.19-1.61-.59-3.06-1.89-1.13-1.01-1.89-2.26-2.11-2.64-.22-.38-.02-.58.17-.77.17-.17.38-.44.57-.66.19-.22.25-.38.38-.63.13-.25.06-.47-.03-.66-.1-.19-.85-2.05-1.17-2.8-.31-.74-.63-.64-.85-.65h-.73c-.25 0-.66.09-1.01.47-.35.38-1.33 1.3-1.33 3.16s1.36 3.67 1.55 3.92c.19.25 2.68 4.09 6.5 5.73.91.39 1.62.62 2.17.79.91.29 1.74.25 2.4.15.73-.11 2.25-.92 2.57-1.8.32-.89.32-1.65.22-1.8-.1-.16-.35-.25-.73-.44z"/>
+    </svg>
+  </a>
+
+  <script>
+    // ======================================
+    // WHATSAPP CONFIGURATION
+    // ======================================
+
+    // Change this number when updating business details.
+    // Include country code without + or spaces.
+    const WHATSAPP_NUMBER = "919999999999";
+
+    function openWhatsApp(message) {
+      const encodedMessage = encodeURIComponent(message);
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    // All WhatsApp buttons
+    document.querySelectorAll(".whatsapp-link").forEach(link => {
+      link.addEventListener("click", function(event) {
+        event.preventDefault();
+
+        const message = this.dataset.message ||
+          "Hello The Green Thali! I would like to make an enquiry.";
+
+        openWhatsApp(message);
+      });
+    });
+
+    // ======================================
+    // NAVBAR SCROLL EFFECT
+    // ======================================
+
+    const navbar = document.getElementById("navbar");
+
+    function handleNavbar() {
+      navbar.classList.toggle("scrolled", window.scrollY > 50);
+    }
+
+    window.addEventListener("scroll", handleNavbar, { passive: true });
+    handleNavbar();
+
+    // ======================================
+    // MOBILE NAVIGATION
+    // ======================================
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    function closeMenu() {
+      navLinks.classList.remove("active");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
+      menuToggle.textContent = "☰";
+      document.body.classList.remove("menu-open");
+    }
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("active");
+
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+      );
+
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+      document.body.classList.toggle("menu-open", isOpen);
+    });
+
+    document.querySelectorAll("#navLinks a").forEach(link => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") closeMenu();
+    });
+
+    // ======================================
+    // FAQ ACCORDION
+    // ======================================
+
+    const faqItems = document.querySelectorAll(".faq-item");
+
+    faqItems.forEach(item => {
+      const question = item.querySelector(".faq-question");
+      const answer = item.querySelector(".faq-answer");
+
+      question.addEventListener("click", () => {
+        const isActive = item.classList.contains("active");
+
+        faqItems.forEach(otherItem => {
+          otherItem.classList.remove("active");
+          otherItem.querySelector(".faq-question")
+            .setAttribute("aria-expanded", "false");
+
+          otherItem.querySelector(".faq-answer").style.maxHeight = null;
+        });
+
+        if (!isActive) {
+          item.classList.add("active");
+          question.setAttribute("aria-expanded", "true");
+          answer.style.maxHeight = answer.scrollHeight + "px";
+        }
+      });
+    });
+
+    // ======================================
+    // SCROLL REVEAL ANIMATION
+    // ======================================
+
+    const revealElements = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12
+      });
+
+      revealElements.forEach(element => observer.observe(element));
+    } else {
+      revealElements.forEach(element => element.classList.add("visible"));
+    }
+
+    // ======================================
+    // GENTLE HERO PARALLAX
+    // ======================================
+
+    const heroImage = document.querySelector(".parallax-image");
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    );
+
+    if (heroImage && !reducedMotion.matches) {
+      let ticking = false;
+
+      window.addEventListener("scroll", () => {
+        if (!ticking) {
+          window.requestAnimationFrame(() => {
+            const scrollPosition = window.scrollY;
+
+            if (scrollPosition < window.innerHeight) {
+              heroImage.style.transform =
+                `translateY(${scrollPosition * 0.18}px) scale(1)`;
+            }
+
+            ticking = false;
+          });
+
+          ticking = true;
+        }
+      }, { passive: true });
+    }
+
+    // ======================================
+    // DYNAMIC COPYRIGHT YEAR
+    // ======================================
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    // ======================================
+    // IMAGE FALLBACK
+    // ======================================
+
+    document.querySelectorAll("img").forEach(img => {
+      img.addEventListener("error", function() {
+        if (!this.dataset.fallbackUsed) {
+          this.dataset.fallbackUsed = "true";
+          this.style.backgroundColor = "#EEE9DD";
+          this.style.objectFit = "cover";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
